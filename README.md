@@ -1,3 +1,27 @@
+# ReVIctory v0.6.0 简体中文汉化版
+
+本仓库基于上游 [**ReTerryDavis/ReVIctory**](https://github.com/ReTerryDavis/ReVIctory) **`v0.6.0` (`6e276ac`)** 制作，移植并扩展了 [**remembering7896/ReVIctory-ZH**](https://github.com/remembering7896/ReVIctory-ZH) 的简体中文汉化方案，完整适配 `v0.6.0` 的全部新增界面与功能。
+
+> **免责与资源声明**：本仓库**不包含任何游戏本体文件、加密密钥或受版权保护的资产**，运行需要用户自行准备合法获取的 Xbox Series `v1.0.2.1` 游戏文件。遵循 `GPL-3.0-or-later` 协议开源。
+
+### 汉化与 v0.6.0 特性
+- **启动器全汉化**：开始游戏 / 设置 / 配置档全界面、原生 FSR 4 抗锯齿档位、按键提示图标选择、手机网页应用开关、一键清缓存与更新检查；使用 Windows 自带 `Microsoft YaHei UI` 字体。
+- **游戏内 F1 菜单与账号选择器汉化**：显示、画质、覆盖层（含浮动窗口与透明度布局）、作弊、实时参数与开发者页签；内置加载 Windows 黑体（`SimHei`），中文无缺字方块。
+- **v0.6.0 新增功能适配**：自由视角（Free-Cam）、实时 FOV、给予武器、无限弹药/体力、世界重力、时间流速、全图解雾、车内第一人称、F1 菜单退出/重启游戏与每次启动自动备份存档。
+
+### 快速使用
+1. 前往本仓库 [**Releases**](https://github.com/liu12220100202-ops/revictory-v06-zh/releases) 下载 `ReVIctory-v0.6.0-ZH-win64.zip` 并解压出 `victory.exe`。
+2. 将 `victory.exe` 放进你的游戏根目录（与 `game_scarlett_master.exe` 同级），直接双击运行打开中文启动器（已内置 AMD FidelityFX DLL）。
+3. 首次运行建议在「设置 → 游戏与缓存」中依次点击 **翻译着色器** → **预热已用管线**，然后点 **开始游戏**。
+4. 游戏内按 **`F1`** 打开设置菜单，按 **`F3`** 打开性能监控；如需作弊菜单，在 `F1 → 覆盖层` 中开启 **作弊页签**。
+
+### 致谢与构建者
+- **上游项目**：[ReTerryDavis/ReVIctory](https://github.com/ReTerryDavis/ReVIctory)（`v0.6.0`）及其所有上游贡献者（VIctory 等）
+- **v0.5.0 汉化基线**：[remembering7896/ReVIctory-ZH](https://github.com/remembering7896/ReVIctory-ZH)（启动器/F1 菜单基础译文与中文字体方案）
+- **v0.6.0 汉化移植与云端构建**：[liu12220100202-ops](https://github.com/liu12220100202-ops) & **Antigravity**（Google DeepMind AI Assistant）
+
+---
+
 <p align="center">
   <img src=".github/assets/hero.svg" alt="ReVIctory — Native Windows x64 Compatibility Layer" width="880" />
 </p>
